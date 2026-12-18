@@ -1,71 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/Rinto02/rinto02/main/assets/neon-core.svg" alt="Neon 3D-inspired digital core scene" />
+<img src="https://raw.githubusercontent.com/Rinto02/rinto02/main/assets/neon-core.svg" width="100%" alt="Rinto — Android, systems and game technology" />
 
-# RINTO
-### ANDROID ENGINEERING · SYSTEMS · GAME TECHNOLOGY
+<br/>
 
-<sub>INDEPENDENT DEVELOPER // BANGLADESH</sub>
-
-[![GitHub](https://img.shields.io/badge/ENTER_THE_GITHUB-090b18?style=for-the-badge&logo=github&logoColor=65efff)](https://github.com/Rinto02)
+[![GitHub](https://img.shields.io/badge/GITHUB-151a16?style=flat-square&logo=github&logoColor=c8f58a)](https://github.com/Rinto02)
+[![Focus](https://img.shields.io/badge/FOCUS-ANDROID%20%2F%20SYSTEMS-c8f58a?style=flat-square&labelColor=151a16)](#what-i-work-on)
+[![Location](https://img.shields.io/badge/BASED-IN%20BANGLADESH-ff9a5d?style=flat-square&labelColor=151a16)](#)
 
 </div>
 
----
+## 01 / ABOUT
+
+I'm an independent developer interested in how software works beneath the surface. I explore Android, native code, Linux internals and game technology — learning by building, testing and debugging.
+
+> **Approach:** understand the layer, trace the behavior, then make the change.
+
+## 02 / WHAT I WORK ON
 
 <table>
 <tr>
-<td width="52%" valign="top">
+<td width="50%" valign="top">
 
-## PLAYER PROFILE
-
-I build across the Android stack, native software and game technology. I’m interested in the layers most people never see: boot chains, kernels, instruction sets, runtime behavior and graphics pipelines.
-
-**Current mindset:** understand the system before changing it.
+### ANDROID PLATFORM
+- Android platform and AOSP
+- Custom ROMs and device trees
+- Linux kernel configuration
+- Native Android development
 
 </td>
-<td width="48%" valign="top">
+<td width="50%" valign="top">
 
-## PRIMARY SYSTEMS
-
-- Android platform & AOSP
-- Linux kernels & device trees
-- ARM64 & native execution
+### LOW-LEVEL & GAME TECH
+- C / C++ and ARM64
 - Static recompilation
 - Reverse engineering
-- Vulkan & OpenGL ES
+- Vulkan and OpenGL ES
 
 </td>
 </tr>
 </table>
 
-## TECH LOADOUT
+## 03 / TOOLBOX
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=android,linux,kotlin,java,c,cpp,python,dart,flutter,bash,git,github&theme=dark&perline=6" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=android,linux,kotlin,java,c,cpp,python,dart,flutter,bash,git,github&theme=dark&perline=6" alt="Android, Linux, Kotlin, Java, C, C++, Python, Dart, Flutter, Bash and Git" />
 
 </div>
 
-## ACTIVE INTERESTS
+## 04 / CURRENT CURIOSITY
 
-| DOMAIN | WORKING AREA |
-|:--|:--|
-| **PLATFORM** | AOSP builds, custom ROMs, kernel configuration, device trees |
-| **NATIVE** | Kotlin, C/C++, Android NDK, low-level debugging |
-| **GAME TECH** | Static recompilation, compatibility layers, reverse engineering |
-| **GRAPHICS** | Vulkan, OpenGL ES, GPU behavior, rendering performance |
+- How Android boots, schedules and talks to hardware.
+- How native binaries execute across architectures.
+- How graphics APIs translate work into pixels.
+- How legacy games can run through recompilation and compatibility layers.
 
 ---
 
 <div align="center">
 
-### TRACE THE STACK. FIND THE LIMIT. BUILD PAST IT.
+### BUILD WITH CURIOSITY. DEBUG WITH PATIENCE.
 
-<sub>NO MAGIC — JUST SYSTEMS, EXPERIMENTS AND ITERATION.</sub>
+<sub>OPEN TO LEARNING, EXPERIMENTS AND INTERESTING TECHNICAL PROBLEMS.</sub>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:03050d,50:101a3d,100:160b2b" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&section=footer&color=0:c8f58a,50:ff9a5d,100:c8f58a" width="100%" />
 
 </div>
