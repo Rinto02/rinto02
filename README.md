@@ -53,8 +53,8 @@ I'm an independent developer interested in how software works beneath the surfac
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Rinto02&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c8f58a&icon_color=ff9a5d&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub stats including commits" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rinto02&layout=compact&hide_border=true&bg_color=0d1117&title_color=c8f58a&text_color=c9d1d9&langs_count=8" alt="Most used programming languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=Rinto02&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c8f58a&icon_color=ff9a5d&text_color=c9d1d9&include_all_commits=true" alt="GitHub stats including commits" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rinto02&layout=compact&hide_border=true&bg_color=0d1117&title_color=c8f58a&text_color=c9d1d9&langs_count=8" alt="Most used programming languages" />
 
 <br/>
 
@@ -62,7 +62,7 @@ I'm an independent developer interested in how software works beneath the surfac
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rinto02&bg_color=0d1117&color=c9d1d9&line=c8f58a&point=ff9a5d&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rinto02&bg_color=0d1117&color=c9d1d9&line=c8f58a&point=ff9a5d&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
