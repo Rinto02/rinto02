@@ -1,98 +1,174 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:24104F,45:6638D8,78:ED6A45,100:FFB36B&text=RINTO&fontSize=88&fontColor=FFFFFF&fontAlignY=42&desc=ANDROID%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20GAME%20TECHNOLOGY&descSize=15&descColor=F8EFFF&descAlignY=63" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&section=header&text=RINTO&fontSize=100&fontColor=EAFBFF&fontAlignY=38&desc=ANDROID%20ENGINEERING%20%2F%2F%20SYSTEMS%20%2F%2F%20GAME%20TECH&descAlignY=60&descSize=16&descColor=9BE7FF&color=0:050816,25:111B3D,55:312E81,78:075985,100:020617&animation=twinkling" />
 
 <br/>
 
-<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/GITHUB-18122B?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-6638D8?style=for-the-badge&labelColor=24104F" />
-<img src="https://komarev.com/ghpvc/?username=Rinto02&style=for-the-badge&color=ED6A45&label=PROFILE+VIEWS" />
+<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/ GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=E0F2FE" /></a>
+<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-0B1020?style=for-the-badge&labelColor=312E81&color=06B6D4" />
+<img src="https://komarev.com/ghpvc/?username=Rinto02&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
 
-<h3>BUILDING BELOW THE SURFACE.</h3>
-<p><i>Android systems · Native engineering · Game technology</i></p>
+<br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=600&size=16&duration=2600&pause=900&color=9B78FF&center=true&vCenter=true&width=650&lines=I+LIKE+TO+KNOW+HOW+THINGS+WORK.;FROM+KERNEL+TO+PIXEL.;FROM+SOURCE+CODE+TO+REAL+DEVICES." alt="Developer focus" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=2400&pause=700&color=67E8F9&center=true&vCenter=true&width=760&lines=ENGINEERING+THE+LAYERS+BELOW.;ANDROID+%2F+LINUX+%2F+NATIVE+CODE.;FROM+HARDWARE+INTERFACES+TO+PIXELS." alt="Animated developer tagline" />
+
+<p>
+<img src="https://img.shields.io/badge/01-SYSTEMS-111B3D?style=flat-square&labelColor=312E81&color=67E8F9" />
+<img src="https://img.shields.io/badge/02-NATIVE-111B3D?style=flat-square&labelColor=312E81&color=67E8F9" />
+<img src="https://img.shields.io/badge/03-GRAPHICS-111B3D?style=flat-square&labelColor=312E81&color=67E8F9" />
+</p>
 
 </div>
 
 ---
 
-<table width="100%">
-<tr>
-<td width="27%" align="center" valign="middle">
-<img src="https://github.com/Rinto02.png" width="170" style="border-radius:50%;" />
-<br/><br/>
-<b>RINTO</b>
-<br/>
-<sub>INDEPENDENT DEVELOPER</sub>
-</td>
-<td width="73%" valign="middle">
-### A LITTLE ABOUT ME
-
-I’m a developer from **Bangladesh**, drawn to the engineering that happens behind the screen. I work across Android platform development, low-level software, and game technology—with a focus on understanding systems rather than just using them.
-
-- **Systems:** AOSP, custom ROMs, Linux kernels, device trees and ARM64.
-- **Game tech:** static recompilation, reverse engineering and compatibility layers.
-- **Development:** Kotlin, C/C++, Android NDK, Flutter and Python.
-- **Graphics:** Vulkan, OpenGL ES and rendering performance.
-</td>
-</tr>
-</table>
-
-## WHAT I WORK WITH
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>01 / ANDROID & SYSTEMS</h3>
-<img src="https://img.shields.io/badge/AOSP-6638D8?style=flat-square&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-24104F?style=flat-square&logo=linux&logoColor=white" />
-<p>Platform builds, kernel work, device configuration, hardware interfaces and system-level debugging.</p>
-</td>
-<td width="50%" valign="top">
-<h3>02 / GAME TECHNOLOGY</h3>
-<img src="https://img.shields.io/badge/RECOMPILATION-ED6A45?style=flat-square" /> <img src="https://img.shields.io/badge/REVERSE_ENGINEERING-24104F?style=flat-square" />
-<p>Native execution, compatibility engineering, graphics translation and bringing complex software to Android.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 / APP ENGINEERING</h3>
-<img src="https://img.shields.io/badge/KOTLIN-6638D8?style=flat-square&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/FLUTTER-24104F?style=flat-square&logo=flutter&logoColor=white" />
-<p>Native Android interfaces, cross-platform apps, clean architecture and practical tooling.</p>
-</td>
-<td width="50%" valign="top">
-<h3>04 / GRAPHICS & PERFORMANCE</h3>
-<img src="https://img.shields.io/badge/VULKAN-ED6A45?style=flat-square&logo=vulkan&logoColor=white" /> <img src="https://img.shields.io/badge/ARM64-24104F?style=flat-square&logo=arm&logoColor=white" />
-<p>Rendering pipelines, GPU-facing APIs, instruction sets and performance investigation.</p>
-</td>
-</tr>
-</table>
-
-## THE TOOLBOX
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,kotlin,java,dart,python,bash&theme=light&perline=7" alt="Languages" />
-<br/>
-<img src="https://skillicons.dev/icons?i=androidstudio,linux,flutter,docker,git,github,vscode&theme=light&perline=7" alt="Tools" />
+
+### `WHO I AM`
+
+**Independent Developer · Bangladesh**
+
+*Curious about what happens beneath the interface.*
+
 </div>
 
-## GITHUB, IN NUMBERS
+<table width="100%">
+<tr>
+<td width="30%" align="center" valign="middle">
+<a href="https://github.com/Rinto02"><img src="https://github.com/Rinto02.png" width="190" alt="Rinto GitHub avatar" /></a>
+<br/>
+<sub><b>RINTO / DEVELOPER</b></sub>
+<br/>
+<sub>ANDROID • SYSTEMS • GAME TECH</sub>
+</td>
+<td width="70%" valign="middle">
+
+### THE ENGINEERING FOCUS
+
+I work across Android platform development, low-level software and game technology. My interest is in understanding how systems behave beneath the surface—from device configuration and native execution to graphics pipelines and performance.
+
+- **Android platform:** AOSP, custom ROMs, Linux kernels, device trees and ARM64.
+- **Game technology:** static recompilation, reverse engineering and compatibility layers.
+- **Native development:** Kotlin, C/C++, Android NDK, Flutter and Python.
+- **Graphics:** Vulkan, OpenGL ES, rendering and performance investigation.
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rinto02&show_icons=true&hide_border=true&bg_color=F7F3FF&title_color=6638D8&icon_color=ED6A45&text_color=382D50" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=Rinto02&hide_border=true&background=F7F3FF&ring=6638D8&fire=ED6A45&currStreakLabel=6638D8&sideLabels=382D50&dates=827A91" alt="Contribution streak" />
+
+## `01` / TECH DOMAINS
+
+<sub>THE STACK IS NOT JUST TOOLS — IT IS THE SYSTEMS THEY CONNECT.</sub>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<div align="center">
+<img src="https://img.shields.io/badge/01-ANDROID_PLATFORM-0B1020?style=for-the-badge&labelColor=312E81&color=67E8F9" />
 <br/><br/>
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rinto02&layout=compact&hide_border=true&bg_color=F7F3FF&title_color=6638D8&text_color=382D50&langs_count=8" alt="Top languages" />
+<img src="https://skillicons.dev/icons?i=android,linux&theme=dark" />
+</div>
+
+Platform builds, kernel work, device configuration, hardware interfaces and system-level debugging.
+</td>
+<td width="50%" valign="top">
+<div align="center">
+<img src="https://img.shields.io/badge/02-GAME_TECHNOLOGY-0B1020?style=for-the-badge&labelColor=312E81&color=67E8F9" />
 <br/><br/>
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rinto02&bg_color=F7F3FF&color=6638D8&line=ED6A45&point=24104F&area=true&hide_border=true" alt="Contribution activity" />
+<img src="https://img.shields.io/badge/NATIVE_EXECUTION-111B3D?style=flat-square&color=67E8F9" />
+<img src="https://img.shields.io/badge/RECOMPILATION-111B3D?style=flat-square&color=67E8F9" />
+</div>
+
+Static recompilation, reverse engineering, compatibility engineering and graphics translation.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<div align="center">
+<img src="https://img.shields.io/badge/03-APP_ENGINEERING-0B1020?style=for-the-badge&labelColor=312E81&color=67E8F9" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=kotlin,flutter,python&theme=dark" />
+</div>
+
+Native Android interfaces, cross-platform applications, architecture and practical developer tooling.
+</td>
+<td width="50%" valign="top">
+<div align="center">
+<img src="https://img.shields.io/badge/04-GRAPHICS_&_PERFORMANCE-0B1020?style=for-the-badge&labelColor=312E81&color=67E8F9" />
+<br/><br/>
+<img src="https://img.shields.io/badge/VULKAN-111B3D?style=flat-square&logo=vulkan&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/ARM64-111B3D?style=flat-square&logo=arm&logoColor=67E8F9" />
+</div>
+
+Rendering pipelines, GPU-facing APIs, instruction sets and performance analysis.
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `02` / THE TOOLCHAIN
+
+<sub>LANGUAGES • PLATFORMS • ENVIRONMENTS</sub>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,kotlin,java,dart,python,bash&theme=dark&perline=7" alt="Programming languages" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=androidstudio,linux,flutter,docker,git,github,vscode&theme=dark&perline=7" alt="Development tools" />
+
 </div>
 
 ---
 
 <div align="center">
-<h3>ALWAYS CURIOUS. ALWAYS BUILDING.</h3>
-<p><i>“The interesting part is what happens underneath.”</i></p>
-<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/LETS_CONNECT-6638D8?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+## `03` / GITHUB TELEMETRY
+
+<sub>LIVE PROFILE METRICS • CONTRIBUTION SIGNALS</sub>
+
 <br/><br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:24104F,50:6638D8,100:ED6A45" />
+
+<a href="https://github.com/Rinto02">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rinto02&show_icons=true&hide_border=true&rank_icon=github&bg_color=050816&title_color=67E8F9&icon_color=A78BFA&text_color=DCEBFF&ring_color=22D3EE" alt="GitHub profile statistics" />
+</a>
+<a href="https://github.com/Rinto02">
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=Rinto02&hide_border=true&background=050816&ring=22D3EE&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=DCEBFF&dates=8293B5" alt="GitHub contribution streak" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Rinto02">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rinto02&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=DCEBFF&langs_count=8" alt="Most used programming languages" />
+</a>
+<br/><br/>
+<a href="https://github.com/Rinto02">
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rinto02&bg_color=050816&color=DCEBFF&line=22D3EE&point=A78BFA&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity graph" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### `ALWAYS CURIOUS. ALWAYS BUILDING.`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=14&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=TRACE+THE+ROOT+CAUSE.;UNDERSTAND+THE+WHOLE+STACK.;MAKE+THE+HARD+THINGS+WORK." alt="Animated closing line" />
+
+<br/>
+
+<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=67E8F9&labelColor=312E81" /></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=170&color=0:020617,35:075985,70:312E81,100:050816" />
+
 </div>
