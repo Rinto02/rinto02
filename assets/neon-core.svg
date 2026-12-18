@@ -1,34 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b0d"/><stop offset=".58" stop-color="#111816"/><stop offset="1" stop-color="#1b241b"/></linearGradient>
-  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ff70"/><stop offset="1" stop-color="#72d65b"/></linearGradient>
-  <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb45f"/><stop offset="1" stop-color="#ff6d43"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b5d99a" stroke-opacity=".09"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1200" height="520" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="520" rx="22" fill="url(#grid)"/>
-<path d="M0 420L1200 160M0 470L1200 210" stroke="#b6e879" stroke-opacity=".09" stroke-width="1"/>
-<path d="M48 48H1152V472H48Z" fill="none" stroke="#d4f7a1" stroke-opacity=".25"/>
-<path d="M48 92H1152" stroke="#d4f7a1" stroke-opacity=".22"/>
-<g font-family="monospace">
- <text x="82" y="77" fill="#c8f58a" font-size="14" letter-spacing="4">RINTO / INDEPENDENT DEVELOPER</text>
- <text x="1118" y="77" fill="#8b9b83" font-size="11" text-anchor="end" letter-spacing="2">BANGLADESH · 01—04</text>
- <text x="82" y="222" fill="#f2f5e9" font-size="112" font-weight="700" letter-spacing="-8">RINTO</text>
- <text x="88" y="265" fill="#c8f58a" font-size="18" letter-spacing="5">ANDROID / SYSTEMS / GAME TECH</text>
- <text x="88" y="326" fill="#aab6a1" font-size="13" letter-spacing="2">LOW-LEVEL CURIOSITY. PRACTICAL BUILDS.</text>
- <text x="88" y="350" fill="#aab6a1" font-size="13" letter-spacing="2">ALWAYS LEARNING HOW THE STACK WORKS.</text>
- <text x="88" y="428" fill="#ff9a5d" font-size="12" letter-spacing="3">[ BUILD ]  [ DEBUG ]  [ REPEAT ]</text>
-</g>
-<g transform="translate(865 275)" filter="url(#glow)">
- <path d="M0 -126L112 -63V63L0 126L-112 63V-63Z" fill="#c8f58a" fill-opacity=".035" stroke="url(#lime)" stroke-width="2"/>
- <path d="M0 -83L73 -42V42L0 83L-73 42V-42Z" fill="none" stroke="#c8f58a" stroke-opacity=".65" stroke-width="1.5"/>
- <path d="M0 -126V-83M112 -63L73 -42M112 63L73 42M0 126V83M-112 63L-73 42M-112 -63L-73 -42" stroke="#c8f58a" stroke-width="2"/>
- <path d="M0 -82L0 82M-72 -41L72 41M72 -41L-72 41" stroke="#c8f58a" stroke-opacity=".35"/>
- <circle r="37" fill="#c8f58a" fill-opacity=".12" stroke="url(#orange)" stroke-width="2"/>
- <circle r="12" fill="#e5ff70"/>
-</g>
-<g fill="#c8f58a"><circle cx="1040" cy="190" r="3"/><circle cx="688" cy="390" r="3"/><circle cx="1018" cy="385" r="3"/></g>
-<g stroke="#ff9a5d" stroke-width="2"><path d="M1030 190h48M1054 166v48M670 390h36M688 372v36"/></g>
-<path d="M48 472H1152" stroke="url(#lime)" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Rinto — Android and systems developer</title>
+  <desc id="desc">Minimal dark profile banner with a clean wordmark and lime accent.</desc>
+  <rect width="1200" height="240" rx="12" fill="#0d1117"/>
+  <rect x="0" y="0" width="6" height="240" fill="#b7e58a"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="62" fill="#b7e58a" font-size="13" font-weight="600" letter-spacing="4">INDEPENDENT DEVELOPER</text>
+    <text x="72" y="157" fill="#f0f3f6" font-size="82" font-weight="700" letter-spacing="-3">RINTO</text>
+    <text x="78" y="194" fill="#9da7b3" font-size="16" letter-spacing="3">ANDROID  ·  SYSTEMS  ·  GAME TECH</text>
+  </g>
+  <path d="M850 120H1120" stroke="#303943" stroke-width="1"/>
+  <path d="M850 120H1010" stroke="#b7e58a" stroke-width="3"/>
+  <circle cx="1120" cy="120" r="4" fill="#b7e58a"/>
+  <text x="1120" y="153" fill="#788391" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="2">BANGLADESH</text>
 </svg>
