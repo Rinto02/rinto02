@@ -16,8 +16,8 @@
 </g>
 <g filter="url(#glow)">
  <circle cx="600" cy="278" r="205" fill="url(#core)" opacity=".9"/>
- <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(-24 600 280)" fill="none" stroke="#53efff" stroke-width="3" opacity=".8"/>
- <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(36 600 280)" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".8"/>
+ <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(-24 600 280)" fill="none" stroke="#53efff" stroke-width="3" opacity=".8"><animateTransform attributeName="transform" type="rotate" from="-24 600 280" to="336 600 280" dur="22s" repeatCount="indefinite"/></ellipse>
+ <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(36 600 280)" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".8"><animateTransform attributeName="transform" type="rotate" from="36 600 280" to="-324 600 280" dur="30s" repeatCount="indefinite"/></ellipse>
  <circle cx="600" cy="278" r="78" fill="#070d20" stroke="#7af5ff" stroke-width="2"/>
  <circle cx="600" cy="278" r="62" fill="none" stroke="#8b6bff" stroke-width="1.5" stroke-dasharray="5 8"/>
  <path d="M600 205V351M527 278H673" stroke="#65eaff" stroke-opacity=".5"/>
