@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#03050d"/><stop offset=".55" stop-color="#090d22"/><stop offset="1" stop-color="#160b2b"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#d8fbff" stop-opacity=".95"/><stop offset=".18" stop-color="#36dfff" stop-opacity=".9"/><stop offset=".48" stop-color="#7655ff" stop-opacity=".52"/><stop offset="1" stop-color="#080b20" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#54f5ff"/><stop offset=".5" stop-color="#8064ff"/><stop offset="1" stop-color="#ff4bd8"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6b80bd" stroke-opacity=".15" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="560" rx="28" fill="url(#grid)"/>
+<path d="M0 420L1200 250M0 500L1200 330M0 340L1200 170" stroke="#24dfff" stroke-opacity=".12"/>
+<g fill="none" stroke="url(#edge)" stroke-width="2" opacity=".85">
+ <path d="M600 55 860 205 860 390 600 520 340 390 340 205Z" opacity=".65"/>
+ <path d="M600 95 820 220 820 370 600 485 380 370 380 220Z" opacity=".45"/>
+ <path d="M600 135 780 235 780 350 600 450 420 350 420 235Z" opacity=".35"/>
+</g>
+<g filter="url(#glow)">
+ <circle cx="600" cy="278" r="205" fill="url(#core)" opacity=".9"/>
+ <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(-24 600 280)" fill="none" stroke="#53efff" stroke-width="3" opacity=".8"/>
+ <ellipse cx="600" cy="280" rx="170" ry="58" transform="rotate(36 600 280)" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".8"/>
+ <circle cx="600" cy="278" r="78" fill="#070d20" stroke="#7af5ff" stroke-width="2"/>
+ <circle cx="600" cy="278" r="62" fill="none" stroke="#8b6bff" stroke-width="1.5" stroke-dasharray="5 8"/>
+ <path d="M600 205V351M527 278H673" stroke="#65eaff" stroke-opacity=".5"/>
+ <circle cx="600" cy="278" r="30" fill="url(#core)"/>
+</g>
+<g font-family="monospace" fill="#d9faff">
+ <text x="54" y="68" font-size="13" letter-spacing="4" fill="#68eaff">RINTO // DIGITAL FRONTIER</text>
+ <text x="54" y="105" font-size="10" letter-spacing="3" fill="#7d8bb7">ANDROID • SYSTEMS • GAME TECHNOLOGY</text>
+ <text x="54" y="492" font-size="11" letter-spacing="3" fill="#68eaff">CORE SYSTEM ONLINE</text>
+ <text x="54" y="516" font-size="9" letter-spacing="2" fill="#8493b8">BUILD / BREAK / UNDERSTAND</text>
+ <text x="1000" y="68" font-size="10" text-anchor="end" letter-spacing="2" fill="#a78bfa">SYS. 01 / 04</text>
+ <text x="1140" y="490" font-size="10" text-anchor="end" letter-spacing="2" fill="#68eaff">ARM64 // NATIVE</text>
+</g>
+<g fill="none" stroke="#6cecff" stroke-width="1.5" opacity=".75">
+ <path d="M78 155h105l28 28h80M1120 150h-95l-30 30h-70M80 390h125l35-35h75M1120 390h-120l-40-35h-65"/>
+ <circle cx="291" cy="183" r="4" fill="#6cecff"/><circle cx="925" cy="180" r="4" fill="#a78bfa"/>
+ <circle cx="315" cy="355" r="4" fill="#a78bfa"/><circle cx="895" cy="355" r="4" fill="#6cecff"/>
+</g>
+<g font-family="monospace" font-size="10" fill="#9baed3">
+ <text x="78" y="145">PLATFORM LAYER</text><text x="1120" y="140" text-anchor="end">RENDER PIPELINE</text>
+ <text x="80" y="410">LOW-LEVEL LOGIC</text><text x="1120" y="410" text-anchor="end">NATIVE EXECUTION</text>
+</g>
+<path d="M0 545H1200" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+</svg>
