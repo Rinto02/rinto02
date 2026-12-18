@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/ GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=E0F2FE" /></a>
+<a href="https://github.com/Rinto02"><img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=E0F2FE" /></a>
 <img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-0B1020?style=for-the-badge&labelColor=312E81&color=06B6D4" />
 <img src="https://komarev.com/ghpvc/?username=Rinto02&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
 
