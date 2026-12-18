@@ -49,7 +49,24 @@ I'm an independent developer interested in how software works beneath the surfac
 
 </div>
 
-## 04 / CURRENT CURIOSITY
+## 04 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Rinto02&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c8f58a&icon_color=ff9a5d&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub stats including commits" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rinto02&layout=compact&hide_border=true&bg_color=0d1117&title_color=c8f58a&text_color=c9d1d9&langs_count=8" alt="Most used programming languages" />
+
+<br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=Rinto02&hide_border=true&background=0D1117&ring=C8F58A&fire=FF9A5D&currStreakLabel=C8F58A&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rinto02&bg_color=0d1117&color=c9d1d9&line=c8f58a&point=ff9a5d&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
+
+## 05 / CURRENT CURIOSITY
 
 - How Android boots, schedules and talks to hardware.
 - How native binaries execute across architectures.
